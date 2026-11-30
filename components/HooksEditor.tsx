@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useSnapshot, ref } from 'valtio'
 import type monaco from 'monaco-editor'
 import { ArrowBendLeftUp } from 'phosphor-react'
