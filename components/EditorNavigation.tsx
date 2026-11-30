@@ -1,4 +1,4 @@
-import React, { useState, useRef, ReactNode } from 'react'
+import { useState, useRef, ReactNode } from 'react'
 import {
   Share,
   DownloadSimple,
