@@ -1,5 +1,4 @@
 import dynamic from 'next/dynamic'
-import React from 'react'
 import Split from 'react-split'
 import { useSnapshot } from 'valtio'
 import state from '../../state'

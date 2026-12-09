@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useSnapshot } from 'valtio'
 
 import { useTheme } from 'next-themes'
