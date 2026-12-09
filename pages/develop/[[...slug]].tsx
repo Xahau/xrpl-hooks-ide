@@ -158,7 +158,6 @@ const Home: NextPage = () => {
       <main style={{ display: 'flex', flex: 1, position: 'relative' }}>
         <HooksEditor />
         {canCompile && (
-          // @ts-expect-error React 18 compatibility
           <Hotkeys
             keyName="command+b,ctrl+b"
             onKeyDown={() => !snap.compiling && snap.files.length && compileCode(snap.active)}
@@ -194,7 +193,6 @@ const Home: NextPage = () => {
           </Hotkeys>
         )}
         {activeFileExt === 'js' && (
-          // @ts-expect-error React 18 compatibility
           <Hotkeys
             keyName="command+b,ctrl+b"
             onKeyDown={() => !snap.compiling && snap.files.length && compileCode(snap.active)}
