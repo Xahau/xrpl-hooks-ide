@@ -5,7 +5,7 @@ import { useTheme } from 'next-themes'
 import { useRouter } from 'next/router'
 import NextLink from 'next/link'
 import ReactTimeAgo from 'react-time-ago'
-import filesize from 'filesize'
+import { filesize } from 'filesize'
 
 import Box from './Box'
 import Container from './Container'
