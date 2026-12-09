@@ -52,7 +52,10 @@
     "react-time-ago": "^7.4.4",
     "reconnecting-websocket": "^4.4.0",
     "regexify-string": "^1.0.17",
+    "ripple-address-codec": "^4.3.1",
     "ripple-binary-codec": "npm:xahau-binary-codec@^2.3.1",
+    "ripple-keypairs": "^2.0.0",
+    "ripple-secret-codec": "^1.0.3",
     "valtio": "^2.3.2",
     "vscode-jsonrpc": "6.0.0",
     "wabt": "^1.0.30",
@@ -70,5 +73,6 @@
   },
   "engines": {
     "node": ">=22.0.0"
-  }
+  },
+  "packageManager": "pnpm@10.34.9"
 }
