@@ -3266,13 +3266,13 @@ react-split@^2.0.14:
     prop-types "^15.5.7"
     split.js "^1.6.0"
 
-react-stay-scrolled@^7.4.0:
-  version "7.4.0"
-  resolved "https://registry.npmjs.org/react-stay-scrolled/-/react-stay-scrolled-7.4.0.tgz"
-  integrity sha512-qhdhzhRHLqcq2T7J/fyZQ5H3koEEbdpSA9TUFm7UfFuGQVZZpdokoRbeGQrDMqPZNgCmFuZHqjNe0CT3mXgcaQ==
+react-stay-scrolled@^10.0.0:
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/react-stay-scrolled/-/react-stay-scrolled-10.0.0.tgz#7a67f7df9dd7c3fbedb0a71e7bded6b633d26b12"
+  integrity sha512-S8r4Jw+IM+ocdhV69f5OPvNph5u28vtyMwbti8NVol0ZAU9u26dfKTiRESl/EiXVsJ2gJM4+Jnq9ax5Bb3JFGA==
   dependencies:
     memoize-one "^6.0.0"
-    tiny-invariant "^1.2.0"
+    tiny-invariant "^1.3.3"
 
 react-style-singleton@^2.2.2, react-style-singleton@^2.2.3:
   version "2.2.3"
@@ -3713,10 +3713,10 @@ timers-browserify@^1.0.1:
   dependencies:
     process "~0.11.0"
 
-tiny-invariant@^1.2.0:
-  version "1.2.0"
-  resolved "https://registry.npmjs.org/tiny-invariant/-/tiny-invariant-1.2.0.tgz"
-  integrity sha512-1Uhn/aqw5C6RI4KejVeTg6mIS7IqxnLJ8Mv2tV5rTc0qWobay7pDUz6Wi392Cnc8ak1H0F2cjoRzb2/AW4+Fvg==
+tiny-invariant@^1.3.3:
+  version "1.3.3"
+  resolved "https://registry.yarnpkg.com/tiny-invariant/-/tiny-invariant-1.3.3.tgz#46680b7a873a0d5d10005995eb90a70d74d60127"
+  integrity sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==
 
 tiny-secp256k1@^1.1.3:
   version "1.1.6"
