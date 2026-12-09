@@ -3418,10 +3418,10 @@ ripple-address-codec@^5.0.0:
     "@scure/base" "^1.1.3"
     "@xrplf/isomorphic" "^1.0.0"
 
-"ripple-binary-codec@npm:xahau-binary-codec@^2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/xahau-binary-codec/-/xahau-binary-codec-2.3.0.tgz#930edabc21835cc233b8552592c596cca9f0feb6"
-  integrity sha512-Q5D5CrZhvOUQduGWKjJO217KBMqTnRVg8r0xShtq2g7m9G0nzJkh6OrVLlrvyaNCYu5z2St58FEM+k84BeQ+hQ==
+"ripple-binary-codec@npm:xahau-binary-codec@^2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/xahau-binary-codec/-/xahau-binary-codec-2.3.1.tgz#b7859eecb99884e360fe748094b31d1995279f2a"
+  integrity sha512-E+jTy4rGcZeGfdVCPa0/y49oiB4alpIMHMDFmuDfFPFLsFT1GSnt4m4ooDYoX09dC7498dr47qEVHpfmPBdI7Q==
   dependencies:
     "@xrplf/isomorphic" "^1.0.1"
     bignumber.js "^9.0.0"
@@ -3948,13 +3948,13 @@ valtio@^2.3.2:
   dependencies:
     proxy-compare "^3.0.1"
 
-verify-xrpl-signature@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.npmjs.org/verify-xrpl-signature/-/verify-xrpl-signature-9.0.0.tgz"
-  integrity sha512-FJiCkyH7Q4jOzYoHtI8xa18m3kuF+ywm8xZAmkFKbGD2V2nbh4uHSoD4fcWGP3VMu1jtRL1zVQeIhVkwM1x7Sw==
+verify-xrpl-signature@^9.2.0:
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/verify-xrpl-signature/-/verify-xrpl-signature-9.2.0.tgz#4ec574a5f4efa08782404e6e0927e1725740a788"
+  integrity sha512-JeJY2QsjOy7UX8UcXZ5GVU6VUZVnSd3kd0894cmgD29u5oSE3MjfAMfmycYkqt0ml90iceYAuD6IjMPr4cfowA==
   dependencies:
     ripple-keypairs "^1.1.4"
-    xrpl-binary-codec-prerelease "^9.0.0"
+    xrpl-binary-codec-prerelease "^9.2.0"
 
 vfile-message@^3.0.0:
   version "3.1.2"
@@ -4084,10 +4084,10 @@ xahau-address-codec@^5.0.0:
     "@scure/base" "^1.1.3"
     "@xrplf/isomorphic" "^1.0.0"
 
-xrpl-accountlib@^9.1.0:
-  version "9.1.0"
-  resolved "https://registry.npmjs.org/xrpl-accountlib/-/xrpl-accountlib-9.1.0.tgz"
-  integrity sha512-PX14KKdceCzm7LD1i5wSDecRCOAanPLoBhxObbJtcssfcBYbjGAyvPQrTLwWMC1UPC6+gGy7iMhb8CLNPifg8g==
+xrpl-accountlib@^9.4.0:
+  version "9.4.0"
+  resolved "https://registry.yarnpkg.com/xrpl-accountlib/-/xrpl-accountlib-9.4.0.tgz#cf77e90e91ff3363b90d2a83da636e3164bd0d66"
+  integrity sha512-XiVZgdsKVVXDnF2VluBFGUI+fkJVjaVLRRoo53dBIwtFpJ/WNTq9COUFwZ9P1TuOsyxbITfWfR0cVqFkSLeOfQ==
   dependencies:
     assert "^2.0.0"
     bip32 "^2.0.6"
@@ -4099,16 +4099,16 @@ xrpl-accountlib@^9.1.0:
     ripple-address-codec "^4.2.5"
     ripple-keypairs "^2.0.0"
     ripple-secret-codec "^1.0.3"
-    verify-xrpl-signature "^9.0.0"
-    xrpl-binary-codec-prerelease "^9.0.0"
+    verify-xrpl-signature "^9.2.0"
+    xrpl-binary-codec-prerelease "^9.2.0"
     xrpl-client "^2.3.0"
     xrpl-secret-numbers "^0.3.5"
-    xrpl-sign-keypairs "^9.0.0"
+    xrpl-sign-keypairs "^9.2.0"
 
-xrpl-binary-codec-prerelease@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.npmjs.org/xrpl-binary-codec-prerelease/-/xrpl-binary-codec-prerelease-9.0.0.tgz"
-  integrity sha512-tAVw+YBmrs2qppW4cfPsP+Z2xTZt76G91SaH2u7+20U/V3NDbdKAKggYP38QK2RyCtrKzjpTWZsK+sTIuVFdqg==
+xrpl-binary-codec-prerelease@^9.2.0:
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/xrpl-binary-codec-prerelease/-/xrpl-binary-codec-prerelease-9.2.0.tgz#8376a3129669637cf224d971d312bb537a3b8097"
+  integrity sha512-xL8MGgrzWro8Ub9s9l9VtapzBBwn33+Ps7xNC9+F1Y2lBpRGPBW4uP51KgXCse6wHnm98N7ySahgCUR8RNn2yQ==
   dependencies:
     "@xrplf/isomorphic" "^1.0.1"
     bignumber.js "^9.0.0"
@@ -4131,15 +4131,15 @@ xrpl-secret-numbers@^0.3.5:
     brorand "^1.1.0"
     ripple-keypairs "^2.0.0"
 
-xrpl-sign-keypairs@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.npmjs.org/xrpl-sign-keypairs/-/xrpl-sign-keypairs-9.0.0.tgz"
-  integrity sha512-zKSBBgGu8Fkbcbt5ukipk1K6vXyWU6GhOHMhMdxMm0vRKkvX5X9z7f9JAfvpbH6pAuMuGKUW7ZbVGUzf8jXA4w==
+xrpl-sign-keypairs@^9.2.0:
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/xrpl-sign-keypairs/-/xrpl-sign-keypairs-9.2.0.tgz#2990e862bd1434345207a659446612319bde369d"
+  integrity sha512-m5Z2zdGQiEMXo7b5asoe/E/ancHadadQGuTlxHIJfnSfj/eqhgCKMJQyY3XM4+zb7SlvlxqHB/jwEJCN4hDPxQ==
   dependencies:
     big-integer "^1.6.51"
     ripple-address-codec "^4.2.4"
     ripple-keypairs "^2.0.0"
-    xrpl-binary-codec-prerelease "^9.0.0"
+    xrpl-binary-codec-prerelease "^9.2.0"
 
 xtend@^4.0.0, xtend@^4.0.1, xtend@^4.0.2, xtend@~4.0.1:
   version "4.0.2"

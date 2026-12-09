@@ -52,11 +52,11 @@
     "react-time-ago": "^7.4.4",
     "reconnecting-websocket": "^4.4.0",
     "regexify-string": "^1.0.17",
-    "ripple-binary-codec": "npm:xahau-binary-codec@^2.3.0",
+    "ripple-binary-codec": "npm:xahau-binary-codec@^2.3.1",
     "valtio": "^2.3.2",
     "vscode-jsonrpc": "6.0.0",
     "wabt": "^1.0.30",
-    "xrpl-accountlib": "^9.1.0",
+    "xrpl-accountlib": "^9.4.0",
     "xrpl-client": "^2.0.2"
   },
   "devDependencies": {
