@@ -1,0 +1,6 @@
+# Optional native addons with JS fallbacks (and es5-ext's postinstall message): not built.
+allowBuilds:
+  bufferutil: false
+  es5-ext: false
+  tiny-secp256k1: false
+  utf-8-validate: false
